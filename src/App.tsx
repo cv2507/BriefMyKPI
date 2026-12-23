@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { BrowserRouter, Route, Routes, useLocation } from 'react-router-dom'
+import { Analytics } from '@vercel/analytics/react'
 import { BriefProvider } from './context/BriefContext'
 import { Navbar } from './components/Navbar'
 import { Footer } from './components/Footer'
@@ -44,6 +45,7 @@ function AppShell() {
       </main>
       <Footer onOpenContact={() => setContactOpen(true)} />
       <ContactModal open={contactOpen} onClose={() => setContactOpen(false)} />
+      <Analytics />
     </div>
   )
 }
