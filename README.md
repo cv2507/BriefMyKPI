@@ -19,6 +19,11 @@ BriefMyKPI turns 3 to 5 weekly or monthly summary KPIs into tailored, audience-r
 - **Publication-Grade Exports:** Selective `**bold**` anchors render cleanly on screen and in PDF, remain intact in Markdown, and strip cleanly to plain text in **Copy Brief**.
 - **Built-In Contact Modal:** Footer **Contact & Collaborate** opens an editorial modal with zero backend (`mailto:` composer and 1-click email copy) without clearing your workspace.
 
+## Documentation
+
+- [Product Requirements Document (PRD)](./docs/BriefMyKPI_PRD.pdf): Product scope, user stories, privacy requirements, success metrics, and live rollout plan.
+- [Full App Specification](./docs/BriefMyKPI_App_Specification.pdf): Swiss Editorial Print design tokens, component architecture, Automatic Privacy Check rules, and Gemini structured-output config.
+
 ## Tech Stack
 
 - **Frontend:** React, Vite, TypeScript, Tailwind CSS
