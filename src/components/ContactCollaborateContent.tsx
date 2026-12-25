@@ -4,7 +4,7 @@ import { ArrowRight, Check, Copy, ExternalLink } from 'lucide-react'
 const CONTACT_EMAIL = 'ratanavornvann@gmail.com'
 const LINKEDIN_URL =
   'https://www.linkedin.com/in/chanmoniratana-vornvann-23b8411a0'
-const GITHUB_URL = 'https://github.com/cv2507'
+const GITHUB_URL = 'https://github.com/cv2507/BriefMyKPI'
 
 const TOPICS = ['Role / Internship', 'Collaboration', 'Feedback'] as const
 type TopicOption = (typeof TOPICS)[number]

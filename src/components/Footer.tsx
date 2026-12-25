@@ -1,6 +1,6 @@
 const LINKEDIN_URL =
   'https://www.linkedin.com/in/chanmoniratana-vornvann-23b8411a0'
-const GITHUB_URL = 'https://github.com/cv2507'
+const GITHUB_URL = 'https://github.com/cv2507/BriefMyKPI'
 
 interface FooterProps {
   onOpenContact: () => void
